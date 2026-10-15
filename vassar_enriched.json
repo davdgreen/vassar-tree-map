@@ -2554,6 +2554,11 @@
     "age": "Young",
     "cond": "Fair"
   },
+  "817592": {
+    "sci": "Malus sp",
+    "age": "Semi-mature",
+    "cond": "Poor"
+  },
   "817606": {
     "sci": "Malus sp",
     "age": "Young",
@@ -2872,7 +2877,7 @@
   "817575": {
     "sci": "Malus sp",
     "age": "Semi-mature",
-    "cond": "Good"
+    "cond": "Fair"
   },
   "817596": {
     "sci": "Malus sp",
@@ -4042,11 +4047,6 @@
   "813206": {
     "sci": "Picea abies",
     "age": "Semi-mature",
-    "cond": "Good"
-  },
-  "817577": {
-    "sci": "Malus sp",
-    "age": "Mature",
     "cond": "Good"
   },
   "817582": {
@@ -5538,6 +5538,11 @@
     "sci": "Malus sp",
     "age": "Young",
     "cond": "Good"
+  },
+  "817572": {
+    "sci": "Malus sp",
+    "age": "Semi-mature",
+    "cond": "Fair"
   },
   "817576": {
     "sci": "Cornus florida",
@@ -8696,8 +8701,8 @@
   },
   "817642": {
     "sci": "Malus sp",
-    "age": "Young",
-    "cond": "Poor"
+    "age": "Semi-mature",
+    "cond": "Fair"
   },
   "817657": {
     "sci": "Malus sp",
@@ -9331,6 +9336,11 @@
   },
   "2968150": {
     "sci": "Taxodium distichum",
+    "age": "New planting",
+    "cond": "Good"
+  },
+  "3118382": {
+    "sci": "Nyssa sylvatica",
     "age": "New planting",
     "cond": "Good"
   },
@@ -10184,10 +10194,10 @@
     "age": "Semi-mature",
     "cond": "Good"
   },
-  "817572": {
+  "817589": {
     "sci": "Malus sp",
-    "age": "Semi-mature",
-    "cond": "Poor"
+    "age": "Young",
+    "cond": "Dead"
   },
   "817593": {
     "sci": "Malus sp",
@@ -10877,6 +10887,16 @@
   "811052": {
     "sci": "Magnolia acuminata",
     "age": "Young",
+    "cond": "Good"
+  },
+  "3110922": {
+    "sci": "Quercus rubra",
+    "age": "New planting",
+    "cond": "Good"
+  },
+  "3110923": {
+    "sci": "Quercus palustris",
+    "age": "New planting",
     "cond": "Good"
   },
   "807425": {
@@ -11814,6 +11834,11 @@
     "age": "Mature",
     "cond": "Good"
   },
+  "817577": {
+    "sci": "Malus sp",
+    "age": "Mature",
+    "cond": "Fair"
+  },
   "817581": {
     "sci": "Malus sp",
     "age": "Semi-mature",
@@ -11823,16 +11848,6 @@
     "sci": "Malus sp",
     "age": "Semi-mature",
     "cond": "Good"
-  },
-  "817589": {
-    "sci": "Malus sp",
-    "age": "Young",
-    "cond": "Good"
-  },
-  "817592": {
-    "sci": "Malus sp",
-    "age": "Semi-mature",
-    "cond": "Dead"
   },
   "817599": {
     "sci": "Malus sp",
