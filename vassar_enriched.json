@@ -3174,6 +3174,11 @@
     "age": "New planting",
     "cond": "Good"
   },
+  "3198909": {
+    "sci": "Pinus strobus",
+    "age": "Mature",
+    "cond": "Good"
+  },
   "2458612": {
     "sci": "Malus domestica",
     "age": "Young",
@@ -4587,6 +4592,11 @@
   "1994570": {
     "sci": "Cornus florida",
     "age": "Young",
+    "cond": "Good"
+  },
+  "3198902": {
+    "sci": "Pinus strobus",
+    "age": "Mature",
     "cond": "Good"
   },
   "2571834": {
@@ -6536,7 +6546,7 @@
   },
   "808939": {
     "sci": "Betula nigra",
-    "age": "Young",
+    "age": "Semi-mature",
     "cond": "Good"
   },
   "808949": {
@@ -7684,6 +7694,11 @@
     "age": "New planting",
     "cond": "Good"
   },
+  "3198868": {
+    "sci": "Pinus strobus",
+    "age": "Over-mature",
+    "cond": "Good"
+  },
   "2681050": {
     "sci": "Quercus coccinea",
     "age": "Young",
@@ -7727,6 +7742,11 @@
   "2656117": {
     "sci": "Gymnocladus dioicus",
     "age": "New planting",
+    "cond": "Good"
+  },
+  "3198943": {
+    "sci": "Pinus strobus",
+    "age": "Mature",
     "cond": "Good"
   },
   "2697170": {
@@ -8383,6 +8403,11 @@
     "sci": "Picea abies",
     "age": "Young",
     "cond": "Good"
+  },
+  "811014": {
+    "sci": "Tsuga canadensis",
+    "age": "Semi-mature",
+    "cond": "Dead"
   },
   "811015": {
     "sci": "Picea abies",
@@ -9359,6 +9384,11 @@
     "age": "Young",
     "cond": "Good"
   },
+  "3198924": {
+    "sci": "Pinus strobus",
+    "age": "Over-mature",
+    "cond": "Good"
+  },
   "1651321": {
     "sci": "Acer rubrum",
     "age": "Young",
@@ -10053,11 +10083,6 @@
     "sci": "Pinus strobus",
     "age": "Semi-mature",
     "cond": "Good"
-  },
-  "811014": {
-    "sci": "Tsuga canadensis",
-    "age": "Semi-mature",
-    "cond": "Fair"
   },
   "811018": {
     "sci": "Picea abies",
@@ -12387,6 +12412,11 @@
   "3138882": {
     "sci": "Liriodendron tulipifera",
     "age": "Young",
+    "cond": "Good"
+  },
+  "3198904": {
+    "sci": "Pinus strobus",
+    "age": "Mature",
     "cond": "Good"
   },
   "2697059": {
